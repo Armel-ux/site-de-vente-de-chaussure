@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    max-width:100%; 
+    overflow-x: hidden;
+    background-color: #cccaca7a;
+
+}
+.header{
+    max-width:100%; 
+    background-color: #111;
+    z-index: 10;
+}
+nav{
+    background: #000;
+    padding: 10px 0;
+    color: #fff;
+    z-index: 1200;
+}
+
+.navtop{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 10px 100px;
+    align-items: center;
+}
+.navtop .logo{
+    font-size: 30px;
+    font-weight: 800;
+}
+.navtop .search{
+    position:relative;
+
+}
+.navtop .search input{
+    height: 28px;
+    box-shadow: 0px 0px 0px 5px rgba(240, 209, 163, 0.541);
+    border-radius: 7px;
+    width:200px;
+    border: none;
+    padding-left: 10px;
+    font-size: 17px;
+    outline: none;
+}
+.navtop .search img{
+    width: 25px;
+    position: absolute;
+    right: 0px;
+    cursor: pointer;
+
+}
+.navtop :nth-child(3){
+    font-size: 30px;
+    border-bottom: 2px solid rgb(151, 250, 3);
+}
+
+.navbottom{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding-top: 20px;
+    z-index: 20;
+}
+.navbottom h3{
+    margin-right: 25px;
+    cursor: pointer;
+        z-index: 20;
+
+}
+.navbottom h3:hover{
+    border-bottom: 2px solid #cccaca;
+}
+.presentation{
+    width: 100vw;
+    background-image: url(mur.jpg);
+    background-size: cover;
+    background-color: #111;
+    position: relative;
+    height: 95vh;
+    margin-bottom: 100px;
+}
+.presentation img{
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+    object-fit: cover;
+    position: absolute;
+    background-color: #000;
+}
+.produit{
+    width: 100vw;
+    display: grid;
+    padding: 0 30px;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.item{
+    height: 420px;
+    position: relative;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.26);
+    padding: 5px;
+
+}
+.item-img img{
+    width:100%;
+    object-fit:cover; 
+    margin-bottom: 20px;
+    border-radius: 10px;
+    height: 260px;
+}
+.color span{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #000;
+    display: inline-block;
+    cursor: pointer;
+}
+.color span:nth-child(2){
+    background-color: red;
+}
+.color span:nth-child(3){
+    background-color:blue;
+}
+.size span{
+    font-size: 19;
+    display:inline-block ;
+    font-weight: 900;
+    border:1px solid;
+    padding: 2px 5px;
+    margin: 3px;
+    cursor: pointer;
+}
+.produit .icon{
+    width: 50px;
+    position: absolute;
+    right: 5px;
+    bottom: 10px;
+
+}
+.produit .icon img{
+    width: 100%;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 20%;
+    border: 2px solid;
+}
