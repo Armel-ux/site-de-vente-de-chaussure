@@ -25,7 +25,7 @@ nav{
     display: flex;
     width: 100%;
     justify-content: space-between;
-    padding: 10px 100px;
+    padding: 10px 5%;
     align-items: center;
 }
 .navtop .logo{
@@ -76,12 +76,36 @@ nav{
 }
 .presentation{
     width: 100vw;
-    background-image: url(mur.jpg);
+    background-position: center;
     background-size: cover;
     background-color: #111;
     position: relative;
     height: 95vh;
     margin-bottom: 100px;
+    animation: anime1 50s forwards infinite;
+}
+@keyframes anime1{
+    0%{
+        background-image: url(jordan.jpg);
+    }
+    25%{
+        background-image: url(NIKE+.avif);
+    }
+    40%{
+        background-image: url(AIR+MAX+DN8.avif);
+    }
+    60%{
+        background-image: url(jordan\ rose.avif);
+    }
+    80%{
+        background-image: url(BOOK+1.avif);
+    }
+    90%{
+        background-image: url(nike.avif);
+    }
+    100%{
+        background-image: url(addidas.webp);
+    }
 }
 .presentation img{
     text-align: center;
@@ -152,4 +176,108 @@ nav{
     cursor: pointer;
     border-radius: 20%;
     border: 2px solid;
+}
+footer{
+    background:rgb(14, 5, 27) ;
+}
+.footertop{
+    padding: 20px 40%;
+    font-size: 30px;
+    border-bottom: 3px solid #fff;
+    color: #fff;
+}
+.footerbottom{
+    display: flex;
+    color: #fff;
+    justify-content: space-around;
+    padding-bottom: 10px 30px;
+    flex-wrap: wrap;
+}
+.footerbottom .title{
+    padding: 10px 0;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.footerbottom ul li{
+    list-style-type: none;
+    padding: 5px 0 ;
+}
+.footerbottom ul li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.lastelement{
+    padding: 20px 0;
+}
+.lastelement p{
+    text-transform: uppercase;
+    padding: 20px 0;
+    text-decoration: underline;
+}
+.lastelement input{
+    padding: 10px ;
+    display: inline-block;
+    margin-bottom: 10px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #ddd;
+}
+.lastelement input::placeholder{
+    color: #fff;
+}
+.lastelement button{
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius:5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.lastelement button:hover{
+    background-color: transparent;
+    transform: scale(1.1);
+    color: #fff;
+}
+.last{
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+
+@media(max-width:850px){
+    .element{
+        width: 250px;
+    }
+}
+
+@media(max-width:750px){
+    .navtop input{
+        display: none;
+    }
+    .navtop img{
+        display: none;
+    }
+}
+@media(max-width:620px){
+    .navbottom{
+        flex-direction: column;
+        text-align: center;
+    }
+    .navbottom h3{
+        padding: 5px;
+    }
+    .navbottom h3:hover{
+        border-bottom: none;
+        text-decoration: underline;
+
+    }
+}
+@media (max-width:430){
+    
+    .navtop{
+        flex-direction: column;
+    }
+    .footerbottom .element{
+        width: 150px;
+    }
 }
