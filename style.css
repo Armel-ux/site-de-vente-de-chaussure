@@ -131,8 +131,26 @@ nav{
     border-radius: 10px;
     box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.26);
     padding: 5px;
+    animation: apparition linear;
+    animation-timeline: view();
+    animation-range: entry 0% exit 10% ;
 
 }
+
+@keyframes apparition{
+
+    from{
+        opacity: 0.5;
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+
 .item-img img{
     width:100%;
     object-fit:cover; 
